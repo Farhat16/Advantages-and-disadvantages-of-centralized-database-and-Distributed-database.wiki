@@ -23,6 +23,18 @@ l=limited access by more then one person to the same set of data as there is onl
 4= static SQl cannot be used.
 
 
+5= lack of experience.
+
+6= complex database system
+
+
+Distributed database....
+
+1= Data can b joined and update from different tables which are located on different machines
+
+2= Database can access over different networks.
+
+3= A user don't know where the data is located 
 
 
 
