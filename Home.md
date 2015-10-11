@@ -34,7 +34,18 @@ Distributed database....
 
 2= Database can access over different networks.
 
-3= A user don't know where the data is located 
+3=security management 
+
+4= faster response 
+
+5= lower communication costs
+
+6= Growth easier 
+
+7= local control.
+
+8= data is secure if even a system is fails the integrity of distributed database is maintained .
+
 
 
 
