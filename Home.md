@@ -1,5 +1,7 @@
 Welcome to the Advantages-and-disadvantages-of-centralized-database-and-Distributed-database wiki!
-** Centralized database
+**
+
+*** Centralized database
 Advantages 
 1=data integrity is maximize 
 
@@ -10,6 +12,11 @@ Advantages
 4=data kept in same location is easier to be change and re-organized.
 
 5=All the information can be access at the same time from the same location.
+
+6= portability
+
+7=power supply and maintenance costs are all minimized 
+
 
 *** 
 Disadvantages...
