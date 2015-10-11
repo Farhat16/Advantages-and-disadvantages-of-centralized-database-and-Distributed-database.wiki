@@ -13,6 +13,7 @@ Advantages
 
 *** 
 Disadvantages...
+
 l=limited access by more then one person to the same set of data as there is only one copy of it and it is maintained a single location this can lead to major decrease in general efficiency of
  the system.
 
@@ -20,7 +21,7 @@ l=limited access by more then one person to the same set of data as there is onl
 
 3=if there is not fault tolerant setup and hardware failure occurs all the data within the database will b lost.
 
-4= static SQl cannot be used.
+4= static SQL cannot be used.
 
 
 5= lack of experience.
@@ -47,6 +48,20 @@ Distributed database....
 8= data is secure if even a system is fails the integrity of distributed database is maintained .
 
 
+** Disadvantages
+ 
+1= since the data is access from a remote system. performance is reduced
+2= Static SQL cannot be used
+
+3=network traffic is increased in a distributed database.
+
+4=different DBMS products are used in different systems which increase in complexity of the system.
+
+5=managing system catalog is a difficult task.
+
+6= cost of hardware, software.
+
+7= complex database design.
 
 
 
